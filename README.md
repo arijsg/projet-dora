@@ -9,7 +9,7 @@ HDFS → Spark → Hive → HBase.
 | 2 | Indicateurs et incidents Spark, tables et requêtes Hive | à faire |
 | 3 | HBase, lancement complet, présentation | à faire |
 
-Voir [la répartition](docs/repartition.md) et [les choix de la partie 1](docs/partie1-spark.md).
+Voir [les choix de la partie 1](docs/partie1-spark.md).
 
 ## Lancer la partie 1 sur Docker
 
